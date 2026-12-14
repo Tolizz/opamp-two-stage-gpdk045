@@ -90,7 +90,6 @@ cadence/opamp2026/     Virtuoso library (OpenAccess)
   opamp/               op-amp schematic + symbol
   opamp_tb/            testbench schematic + ADE Explorer (maestro) setup
 docs/
-  opamp_report_gr.pdf  design report (Greek)
   img/                 schematics, PVT and Monte Carlo plots
 ```
 
